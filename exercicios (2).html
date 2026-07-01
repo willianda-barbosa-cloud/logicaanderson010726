@@ -1,0 +1,253 @@
+<!-- <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercicios HTML</title>
+</head>
+<body>
+
+<h1>Exercicio 01 - Artigo de Blog</h1>
+
+<h1>Como aprender programacao em 2026</h1>
+<p>Aprender a programar nunca foi tao acessivel. Com tantos cursos e tutoriais disponiveis na internet, qualquer pessoa pode comecar do zero.</p>
+<h2>Por onde comecar</h2>
+<p>O melhor caminho e comecar pelo basico, entendendo logica de programacao antes de partir para uma linguagem especifica.</p>
+<blockquote>
+  "Todo especialista ja foi um dia um iniciante." - autor desconhecido
+</blockquote>
+<p>Nao desista nos primeiros obstaculos. Para saber mais acesse <a href="https://www.alura.com.br" target="_blank">Alura</a>.</p>
+
+<hr>
+
+<h1>Exercicio 02 - Termos de Servico</h1>
+
+<h1>Termos de Uso</h1>
+<p>Leia os termos antes de usar o sistema.</p>
+
+<strong>Obrigacoes do Usuario:</strong>
+<ul>
+  <li>Colocar informacoes verdadeiras no cadastro</li>
+  <li>Nao compartilhar sua senha com outras pessoas</li>
+  <li>Seguir as regras da plataforma</li>
+</ul>
+
+<strong>Como cancelar sua conta:</strong>
+<ol>
+  <li>Acesse as configuracoes da sua conta</li>
+  <li>Clique em encerrar conta</li>
+  <li>Confirme o codigo enviado no seu email</li>
+</ol>
+
+<hr>
+
+<h1>Exercicio 03 - Galeria de Produtos</h1>
+
+<h1>Catalogo de Produtos</h1>
+
+<p>Teclado Mecanico RGB</p>
+<img src="teclado.jpg" alt="teclado mecanico com iluminacao RGB" width="300" height="200">
+<p>R$ 349,90</p>
+
+<p>Mouse Gamer</p>
+<img src="mouse.jpg" alt="mouse gamer sem fio preto" width="300" height="200">
+<p>R$ 199,90</p>
+
+<hr>
+
+<h1>Exercicio 04 - Tabela de Planos</h1>
+
+<h1>Nossos Planos</h1>
+<table border="1">
+  <thead>
+    <tr>
+      <th>Plano</th>
+      <th>Espaco</th>
+      <th>Preco</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Basic</td>
+      <td>10 GB</td>
+      <td>Gratis</td>
+    </tr>
+    <tr>
+      <td>Professional</td>
+      <td>100 GB</td>
+      <td>R$ 49/mes</td>
+    </tr>
+    <tr>
+      <td>Enterprise</td>
+      <td>1 TB</td>
+      <td>R$ 199/mes</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">Precos podem mudar sem aviso previo</td>
+    </tr>
+  </tfoot>
+</table>
+
+<hr>
+
+<h1>Exercicio 05 - Formulario de Cadastro</h1>
+
+<h1>Cadastro</h1>
+<form>
+  <label for="nome">Nome Completo:</label><br>
+  <input type="text" id="nome" name="nome"><br><br>
+
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email"><br><br>
+
+  <label for="area">Area de Atuacao:</label><br>
+  <select id="area" name="area">
+    <option value="">Selecione</option>
+    <option value="front">Front-End</option>
+    <option value="back">Back-End</option>
+    <option value="infra">Infra</option>
+  </select><br><br>
+
+  <button type="submit">Enviar Cadastro</button>
+</form>
+
+<hr>
+
+<h1>Exercicio 06 - Pagina de Video</h1>
+
+<h1>Treinamento de Integracao 2026</h1>
+
+<p>Video da palestra:</p>
+<video controls width="500">
+  <source src="video.mp4" type="video/mp4">
+  Seu navegador nao suporta video.
+</video>
+
+<p>Audio alternativo:</p>
+<audio controls>
+  <source src="audio.mp3" type="audio/mpeg">
+  Seu navegador nao suporta audio.
+</audio>
+
+<p><a href="slides.pdf" download>Baixar slides em PDF</a></p>
+
+<hr>
+
+<h1>Exercicio 07 - Estrutura Semantica</h1>
+
+<header>
+  <h1>Portal de Noticias</h1>
+</header>
+
+<main>
+  <article>
+    <h2>Novidades em tecnologia</h2>
+    <p>O mercado de tecnologia continua crescendo em 2026. Novas ferramentas surgem a cada semana e os profissionais precisam se atualizar constantemente para nao ficar para tras.</p>
+  </article>
+
+  <aside>
+    <h3>Veja tambem</h3>
+    <ul>
+      <li><a href="#">Como aprender CSS rapido</a></li>
+      <li><a href="#">Top 5 editores de codigo</a></li>
+    </ul>
+  </aside>
+</main>
+
+<footer>
+  <p>2026 - Todos os direitos reservados</p>
+</footer>
+
+<hr>
+
+<h1>Exercicio 08 - Links Ancora (FAQ)</h1>
+
+<h1>Perguntas Frequentes</h1>
+
+<ul>
+  <li><a href="#pergunta1">Como alterar minha senha?</a></li>
+  <li><a href="#pergunta2">Quais as formas de pagamento?</a></li>
+  <li><a href="#pergunta3">Como cancelar minha conta?</a></li>
+</ul>
+
+<br><br><br><br><br><br><br><br>
+
+<h2 id="pergunta1">Como alterar minha senha?</h2>
+<p>Va em configuracoes, clique em seguranca e depois em alterar senha. Digite a senha atual e a nova senha e salve.</p>
+
+<br><br><br><br><br><br><br><br>
+
+<h2 id="pergunta2">Quais as formas de pagamento?</h2>
+<p>Aceitamos cartao de credito, boleto e pix. Para planos maiores tambem temos opcao de fatura mensal.</p>
+
+<br><br><br><br><br><br><br><br>
+
+<h2 id="pergunta3">Como cancelar minha conta?</h2>
+<p>Acesse configuracoes, va em minha assinatura e clique em cancelar plano. Voce fica com acesso ate o fim do periodo pago.</p>
+
+<hr>
+
+<h1>Exercicio 09 - Formulario Avancado</h1>
+
+<h1>Formulario de Candidatura</h1>
+<form>
+
+  <fieldset>
+    <legend>Dados Pessoais</legend>
+    <label for="nome2">Nome Completo:</label><br>
+    <input type="text" id="nome2" name="nome2" required><br><br>
+
+    <label for="nascimento">Data de Nascimento:</label><br>
+    <input type="date" id="nascimento" name="nascimento" required>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Dados Profissionais</legend>
+    <label for="escolaridade">Escolaridade:</label><br>
+    <select id="escolaridade" name="escolaridade" required>
+      <option value="">-- Selecione --</option>
+      <option value="medio">Ensino Medio</option>
+      <option value="superior">Ensino Superior</option>
+      <option value="pos">Pos-Graduacao</option>
+    </select>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Credenciais</legend>
+    <label for="senha">Senha:</label><br>
+    <input type="password" id="senha" name="senha" required minlength="8">
+  </fieldset>
+
+  <br>
+  <button type="submit">Concluir Cadastro</button>
+</form>
+
+<hr>
+
+<h1>Exercicio 10 - Dashboard com Iframe</h1>
+
+<h1>Painel de Monitoramento</h1>
+
+<p>Mapa da empresa:</p>
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.196!2d-46.6333!3d-23.5505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzAxLjgiUyA0NsKwMzgnMDAuMCJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000"
+  width="600"
+  height="350"
+  title="mapa">
+</iframe>
+
+<p>Video de monitoramento:</p>
+<iframe
+
+  width="600"
+  height="350"
+  title="video">
+</iframe>
+
+</body>
+</html> -->
